@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Tasks | TaskFlow Pro</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-icon">✦</div>
+            <h2>TaskFlow<span>.</span></h2>
+        </div>
+
+        <div class="side-label">WORKSPACE</div>
+
+        <a href="/" class="nav-item">▦ &nbsp; Overview</a>
+        <a href="/tasks.html" class="nav-item active">◷ &nbsp; My Tasks</a>
+        <a href="/completed.html" class="nav-item">✓ &nbsp; Completed</a>
+        <a href="/analytics.html" class="nav-item">▥ &nbsp; Analytics</a>
+        <a href="/settings.html" class="nav-item">⚙ &nbsp; Settings</a>
+
+        <div class="sidebar-bottom">
+            <div class="profile">
+                <div class="avatar">S</div>
+                <div>
+                    <strong>My Workspace</strong>
+                    <small>Personal Account</small>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <div class="topbar">
+            <div>
+                <span class="breadcrumb">Workspace / My Tasks</span>
+                <h1>My Tasks</h1>
+            </div>
+            <div class="top-right">
+                <div class="status-dot"></div>
+                <span>System Online</span>
+            </div>
+        </div>
+
+        <section class="welcome">
+            <div>
+                <span class="welcome-tag">TASK MANAGEMENT</span>
+                <h2>Stay organized. Get things done. ✦</h2>
+                <p>Every completed task brings you one step closer to your goals.</p>
+            </div>
+            <div class="welcome-art">✧</div>
+        </section>
+
+        <section class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-top">
+                    <span>Total Tasks</span>
+                    <div class="stat-icon purple">▦</div>
+                </div>
+                <h2 id="totalTasks">0</h2>
+                <small>All your tasks</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <span>Completed</span>
+                    <div class="stat-icon green">✓</div>
+                </div>
+                <h2 id="completedTasks">0</h2>
+                <small>Tasks finished</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <span>Pending</span>
+                    <div class="stat-icon orange">◷</div>
+                </div>
+                <h2 id="pendingTasks">0</h2>
+                <small>Still in progress</small>
+            </div>
+        </section>
+
+        <section class="task-section">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-tag">YOUR WORKSPACE</span>
+                    <h2>All Tasks</h2>
+                    <p>Search, organize and manage your tasks.</p>
+                </div>
+                <div class="task-badge">● Live Data</div>
+            </div>
+
+            <div class="task-toolbar">
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="⌕  Search your tasks..."
+                >
+
+                <select id="filterSelect">
+                    <option value="all">All Tasks</option>
+                    <option value="pending">Pending</option>
+                    <option value="completed">Completed</option>
+                </select>
+            </div>
+
+            <div class="list-heading">
+                <span>TASK DETAILS</span>
+                <span>ACTIONS</span>
+            </div>
+
+            <div id="taskList"></div>
+
+            <div id="emptyMessage" class="empty-message" hidden>
+                <div>✧</div>
+                <h3>No tasks found</h3>
+                <p>Try another search or change your filter.</p>
+            </div>
+
+        </section>
+
+        <footer>
+            <span>TaskFlow Pro © 2026</span>
+            <span>Built for productivity ✦</span>
+        </footer>
+
+    </main>
+</div>
+
+<script src="tasks.js"></script>
+</body>
+</html>

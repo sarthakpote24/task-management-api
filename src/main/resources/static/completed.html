@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Completed Tasks | TaskFlow Pro</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-icon">✦</div>
+            <h2>TaskFlow<span>.</span></h2>
+        </div>
+
+        <div class="side-label">WORKSPACE</div>
+
+        <a href="/" class="nav-item">▦ &nbsp; Overview</a>
+        <a href="/tasks.html" class="nav-item">◷ &nbsp; My Tasks</a>
+        <a href="/completed.html" class="nav-item active">✓ &nbsp; Completed</a>
+        <a href="/analytics.html" class="nav-item">▥ &nbsp; Analytics</a>
+        <a href="/settings.html" class="nav-item">⚙ &nbsp; Settings</a>
+
+        <div class="sidebar-bottom">
+            <div class="profile">
+                <div class="avatar">S</div>
+                <div>
+                    <strong>My Workspace</strong>
+                    <small>Personal Account</small>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <div class="topbar">
+            <div>
+                <span class="breadcrumb">Workspace / Completed</span>
+                <h1>Completed Tasks</h1>
+            </div>
+            <div class="top-right">
+                <div class="status-dot"></div>
+                <span>System Online</span>
+            </div>
+        </div>
+
+        <section class="welcome">
+            <div>
+                <span class="welcome-tag">YOUR ACHIEVEMENTS</span>
+                <h2>Progress looks good on you. ✦</h2>
+                <p>Every completed task is another step forward. Keep going!</p>
+            </div>
+            <div class="welcome-art">✓</div>
+        </section>
+
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <span>Completed Tasks</span>
+                    <div class="stat-icon green">✓</div>
+                </div>
+                <h2 id="completedCount">0</h2>
+                <small>Successfully finished</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <span>Pending Tasks</span>
+                    <div class="stat-icon orange">◷</div>
+                </div>
+                <h2 id="pendingCount">0</h2>
+                <small>Still in progress</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <span>Completion Rate</span>
+                    <div class="stat-icon purple">↗</div>
+                </div>
+                <h2 id="completionRate">0%</h2>
+                <small>Overall progress</small>
+            </div>
+
+        </section>
+
+        <section class="task-section">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-tag">YOUR ACHIEVEMENTS</span>
+                    <h2>Finished Tasks</h2>
+                    <p>Here are the tasks you have successfully completed.</p>
+                </div>
+                <div class="task-badge">● Updated Live</div>
+            </div>
+
+            <div class="progress-container">
+                <div class="progress-info">
+                    <span>Overall Progress</span>
+                    <strong id="progressLabel">0%</strong>
+                </div>
+                <div class="progress-track">
+                    <div id="progressBar" class="progress-fill"></div>
+                </div>
+            </div>
+
+            <div class="list-heading">
+                <span>COMPLETED TASKS</span>
+                <span>ACTIONS</span>
+            </div>
+
+            <div id="completedList"></div>
+
+            <div id="emptyMessage" class="empty-message" hidden>
+                <div>✧</div>
+                <h3>No completed tasks yet</h3>
+                <p>Finish a task and it will appear here.</p>
+                <a href="/tasks.html" class="back-link">Go to My Tasks →</a>
+            </div>
+
+        </section>
+
+        <footer>
+            <span>TaskFlow Pro © 2026</span>
+            <span>Built for productivity ✦</span>
+        </footer>
+
+    </main>
+</div>
+
+<script src="completed.js"></script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow Pro | Productivity Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-icon">✦</div>
+            <h2>TaskFlow<span>.</span></h2>
+        </div>
+
+        <div class="side-label">WORKSPACE</div>
+
+        <div class="nav-item active">▦ &nbsp; Overview</div>
+        <div class="nav-item">◷ &nbsp; My Tasks</div>
+        <div class="nav-item">✓ &nbsp; Completed</div>
+
+        <div class="sidebar-bottom">
+            <div class="profile">
+                <div class="avatar">S</div>
+                <div>
+                    <strong>My Workspace</strong>
+                    <small>Personal Account</small>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <div class="topbar">
+            <div>
+                <span class="breadcrumb">Workspace / Overview</span>
+                <h1>Dashboard</h1>
+            </div>
+            <div class="top-right">
+                <div class="status-dot"></div>
+                <span>System Online</span>
+            </div>
+        </div>
+
+        <section class="welcome">
+            <div>
+                <span class="welcome-tag">YOUR PRODUCTIVITY SPACE</span>
+                <h2>Make today count. <span>✦</span></h2>
+                <p>Stay focused, organize your work and get things done.</p>
+            </div>
+            <div class="welcome-art">✧</div>
+        </section>
+
+        <section class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-top">
+                    <span>Total Tasks</span>
+                    <div class="stat-icon purple">▦</div>
+                </div>
+                <h2 id="totalTasks">0</h2>
+                <small>All your tasks</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <span>Completed</span>
+                    <div class="stat-icon green">✓</div>
+                </div>
+                <h2 id="completedTasks">0</h2>
+                <small>Tasks finished</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <span>Pending</span>
+                    <div class="stat-icon orange">◷</div>
+                </div>
+                <h2 id="pendingTasks">0</h2>
+                <small>Still in progress</small>
+            </div>
+        </section>
+
+        <section class="task-section">
+            <div class="section-heading">
+                <div>
+                    <span class="section-tag">YOUR WORKSPACE</span>
+                    <h2>My Tasks</h2>
+                    <p>Manage your daily goals and activities.</p>
+                </div>
+                <div class="task-badge">● Live Updates</div>
+            </div>
+
+            <div class="task-input">
+                <input type="text" id="taskInput"
+                    placeholder="What needs to be done today?">
+                <button onclick="addTask()">＋ Add Task</button>
+            </div>
+
+            <div class="list-heading">
+                <span>YOUR TASK LIST</span>
+                <span>STATUS</span>
+            </div>
+
+            <div id="taskList"></div>
+        </section>
+
+        <footer>
+            <span>TaskFlow Pro © 2026</span>
+            <span>Built for productivity ✦</span>
+        </footer>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
